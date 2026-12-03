@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "it": 250000,
+ "at": "2026-12-03T07:09:29",
+ "slots": [
+  {
+   "id": "f60fcfecd094ca49c86686ce6fb72b88f6c1a02c",
+   "s": "fqV0dXl9jEhqsvCVXYm47Q==",
+   "v": "D2D3a3Pso0zG8wAO",
+   "c": "7cz/gRMKbbWUz/Z3eq7n4U2lMuIpV6YVQWE3+iyFtv4xM2nTnrThIe9oKG/eKrvcQp8LsOyV4sqVEzKsRrIQehscAN6xGgYvK2purkrUMlFiHSIFE1xUq+MbARq0"
+  },
+  {
+   "id": "shared",
+   "s": "RGlaGLRu3Og0d86IaJXpKA==",
+   "v": "5daS8o4YoRrdEsat",
+   "c": "l8f5M0SOYJnBPtyL5cLEVvZMFAmPrarn7+Lv86JHIc1tY33j5XxeOMhjdmgXv7G8AEIAa81qwCeJ/vCMt7AiklyR8mihYELcaLfofM2STt0SiR4EAg=="
+  }
+ ],
+ "dir": {
+  "v": "tKOY37iFmDGbriTT",
+  "c": "WKbGO+shVGzdeVWE7UmSM/B3+w0Bj23J+TftLyy26ifDcSS9rBL37OPGupL0bs4+e0VVCTtCriXAHjJT9kCWvyJeeP/1m0sgCBp5Y809Q339FdeA+dWkPhfE62ZWaADUfflaLtLzAss39F8MG2dOdtsSBJ1qhQn7+Wn5WNpUYe9qSOOmW7eNLLvoepnOznjXFW2/SuiIk63fFXWEvWgqRz7XjbZ2cn6iVJFJ3i6oT6lG7dTHNdjARp1ccnpFAROecaaA4b7BssstuJHuRmK8FdxUUYuYOpSYeX7Pt8eu4y/CvxOYLqQVBxyfFs/WBbr9bRfDhP9BbN7FwYX0SbmNqyMH3+giB8uxdhG/L1HJx4z00y39nQlX8/pJLeupr9z15VTywec2K8it5rMCH2evnIJEC4KHGJ62E68WL9q3ZonmoSabUS+fFrIZ7R3zIiGAkk1dw0q2HieRSenQN+4M71evurXqcfjdioNRIcPrAArA/IYuE0ymD7SBNjs8/WX3oji4VSdCITv9gB42knDC6xIXJyzaKCffVcAxZOY3Xlw6IOCymrcf"
+ }
+}
