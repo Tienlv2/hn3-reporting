@@ -9,4 +9,8 @@ Trang web: https://tienlv2.github.io/hn3-reporting/ – đăng nhập bằng tà
   `openssl enc -d -aes-256-cbc -pbkdf2 -iter 250000 -in source.tar.gz.enc | tar xz`
   Khi đóng gói lại (`pub/make_site.py`), luôn dùng `users.json` mới nhất trên nhánh main (`USERS_IN=users.json`) để không mất tài khoản đã cấp.
 
+## Bàn giao / chuyển tài khoản, máy khác
+
+Toàn bộ hướng dẫn tiếp quản nằm trong **`HANDOVER.md` bên trong `source.tar.gz.enc`** (giải nén bằng lệnh ở trên). Bản sao lưu cũng có `tools/` (build, kiểm thử, xuất báo cáo, phát hành). Trợ lý AI đọc `CLAUDE.md` để biết các bước.
+
 Không có dữ liệu nội bộ dạng đọc được trong repo này.
