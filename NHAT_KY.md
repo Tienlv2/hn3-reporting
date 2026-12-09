@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 10/12/2026 02:49 | v2.30 – Trang Master Report như Inside (11 loại dịch vụ, 2 chiều xem, 01/2025→10/12); dữ liệu Inside đến 10/12/2026 |
 | 08/12/2026 15:33 | v2.29.6a – Nhật ký bàn giao NHAT_KY.md tự cập nhật mỗi lần phát hành |
 | 08/12/2026 15:30 | v2.29.6 – Dữ liệu Inside đến 08/12/2026 15:20; NSLĐ bỏ nhân sự nghỉ việc từ tháng trước không có PTTB; nhật ký bàn giao công khai tự cập nhật khi phát hành |
 | 07/12/2026 | v2.29.5 – Sửa lỗi Trung tâm AI khi chạy lệnh; DW04 % thời gian theo tháng hiện tại; công cụ quét toàn hệ thống |
