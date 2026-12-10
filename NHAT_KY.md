@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 10/12/2026 16:27 | v2.35 – Kỳ tới = tháng kế tiếp cho khoảng tùy chọn; Chương trình hành động gom nhóm gọn, chuyên nghiệp; rà UI PC/tablet/điện thoại |
 | 10/12/2026 16:11 | v2.34 – KH tổng HN3 cho phạm vi Gồm ECOM/TLS; tải Excel/Slide/PDF khi mở trong Zalo/Facebook |
 | 10/12/2026 15:33 | Cấp quyền quản trị cho ManhLH@fpt.com |
 | 10/12/2026 10:58 | v2.33 – Điều chuyển Sonnmh/Nhatlq12 (KD1→KD4 từ 01/10/2026): HĐ trước 01/10 giữ KD1 cả ở trang Master Report như Inside; khớp theo acc |
