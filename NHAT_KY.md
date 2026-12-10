@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 10/12/2026 10:48 | v2.32 – Tối ưu UI/UX PC/tablet/điện thoại: bộ lọc Master Report mới (ô chọn nhiều, chọn nhanh kỳ), KPI và ẩn/hiện cột kênh, vùng bấm cảm ứng |
 | 10/12/2026 10:22 | v2.31 – Rà soát Master Report: đối chiếu Inside 64 tổ hợp (sai số 0,1%); Hủy TSD theo danh sách Inside; lấy lại Camera/V.VIP/FPT Play đủ cột |
 | 10/12/2026 02:49 | v2.30 – Trang Master Report như Inside (11 loại dịch vụ, 2 chiều xem, 01/2025→10/12); dữ liệu Inside đến 10/12/2026 |
 | 08/12/2026 15:33 | v2.29.6a – Nhật ký bàn giao NHAT_KY.md tự cập nhật mỗi lần phát hành |
