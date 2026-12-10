@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 10/12/2026 15:33 | Cấp quyền quản trị cho ManhLH@fpt.com |
 | 10/12/2026 10:58 | v2.33 – Điều chuyển Sonnmh/Nhatlq12 (KD1→KD4 từ 01/10/2026): HĐ trước 01/10 giữ KD1 cả ở trang Master Report như Inside; khớp theo acc |
 | 10/12/2026 10:48 | v2.32 – Tối ưu UI/UX PC/tablet/điện thoại: bộ lọc Master Report mới (ô chọn nhiều, chọn nhanh kỳ), KPI và ẩn/hiện cột kênh, vùng bấm cảm ứng |
 | 10/12/2026 10:22 | v2.31 – Rà soát Master Report: đối chiếu Inside 64 tổ hợp (sai số 0,1%); Hủy TSD theo danh sách Inside; lấy lại Camera/V.VIP/FPT Play đủ cột |
