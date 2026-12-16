@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 16/12/2026 09:57 | v2.37 – Dữ liệu Inside đến 16/12/2026 09:45 (hệ thống, Master Report, V3) |
 | 14/12/2026 00:10 | v2.36 – Dữ liệu Inside đến 13/12/2026 23:42 (hệ thống, Master Report, V3); quy trình cập nhật không cần hỏi |
 | 10/12/2026 16:27 | v2.35 – Kỳ tới = tháng kế tiếp cho khoảng tùy chọn; Chương trình hành động gom nhóm gọn, chuyên nghiệp; rà UI PC/tablet/điện thoại |
 | 10/12/2026 16:11 | v2.34 – KH tổng HN3 cho phạm vi Gồm ECOM/TLS; tải Excel/Slide/PDF khi mở trong Zalo/Facebook |
