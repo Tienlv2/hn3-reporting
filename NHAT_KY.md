@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 21/12/2026 17:17 | v2.39.1 – Báo cáo BGĐCN: thiết kế lại REPORT_BGDCN (V3), cập nhật file gửi riêng BGĐCN đến 21/12; quy trình cập nhật mặc định |
 | 21/12/2026 16:57 | v2.39 – Dữ liệu Inside đến 21/12/2026 16:40 (hệ thống, Master Report, V3); Camera lấy ngày online từ ActiveDate |
 | 16/12/2026 10:54 | v2.38 – Sửa Combo Camera theo Ngày online (bù ngày online từ DS Inside theo Ngày online, khớp Inside) |
 | 16/12/2026 09:57 | v2.37 – Dữ liệu Inside đến 16/12/2026 09:45 (hệ thống, Master Report, V3) |
