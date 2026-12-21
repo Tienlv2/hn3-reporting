@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 21/12/2026 16:57 | v2.39 – Dữ liệu Inside đến 21/12/2026 16:40 (hệ thống, Master Report, V3); Camera lấy ngày online từ ActiveDate |
 | 16/12/2026 10:54 | v2.38 – Sửa Combo Camera theo Ngày online (bù ngày online từ DS Inside theo Ngày online, khớp Inside) |
 | 16/12/2026 09:57 | v2.37 – Dữ liệu Inside đến 16/12/2026 09:45 (hệ thống, Master Report, V3) |
 | 14/12/2026 00:10 | v2.36 – Dữ liệu Inside đến 13/12/2026 23:42 (hệ thống, Master Report, V3); quy trình cập nhật không cần hỏi |
