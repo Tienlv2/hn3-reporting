@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 22/12/2026 11:38 | v2.40.2 – Sale gắn kết: rời mạng theo phiếu lương HR (hủy trước online + 6 tháng, Chủ TB đi vắng/Đã chấm dứt) |
 | 22/12/2026 11:26 | v2.40.1 – Sale gắn kết: rời mạng T-6 = 6 tháng tính cả tháng hủy (khớp bảng CLP HR T6 40/41) |
 | 22/12/2026 11:14 | v2.40 – Trang Chính sách Sale gắn kết 2026 + nạp bảng NSLĐ HR T1–T11/2026 (dữ liệu mã hóa), xuất Excel |
 | 21/12/2026 17:17 | v2.39.1 – Báo cáo BGĐCN: thiết kế lại REPORT_BGDCN (V3), cập nhật file gửi riêng BGĐCN đến 21/12; quy trình cập nhật mặc định |
