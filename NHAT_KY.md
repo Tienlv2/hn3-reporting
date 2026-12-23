@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 23/12/2026 13:46 | v2.41.1 – Rà soát số liệu; V3 Onlineday thay cả năm 2026 theo Inside |
 | 23/12/2026 10:54 | v2.41 – Dữ liệu Inside đến 23/12/2026 10:30; V3, REPORT_BGDCN, file BGĐCN |
 | 22/12/2026 11:38 | v2.40.2 – Sale gắn kết: rời mạng theo phiếu lương HR (hủy trước online + 6 tháng, Chủ TB đi vắng/Đã chấm dứt) |
 | 22/12/2026 11:26 | v2.40.1 – Sale gắn kết: rời mạng T-6 = 6 tháng tính cả tháng hủy (khớp bảng CLP HR T6 40/41) |
