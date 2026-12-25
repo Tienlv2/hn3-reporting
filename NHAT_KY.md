@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 25/12/2026 12:18 | v2.41.3 – Cập nhật dữ liệu Inside đến 25/12/2026 11:47 |
 | 23/12/2026 14:26 | v2.41.2 – Cập nhật dữ liệu Inside đến 23/12/2026 ~14:00 |
 | 23/12/2026 13:46 | v2.41.1 – Rà soát số liệu; V3 Onlineday thay cả năm 2026 theo Inside |
 | 23/12/2026 10:54 | v2.41 – Dữ liệu Inside đến 23/12/2026 10:30; V3, REPORT_BGDCN, file BGĐCN |
