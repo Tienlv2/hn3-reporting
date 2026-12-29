@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 29/12/2026 14:11 | v2.41.6 – Cập nhật dữ liệu Inside đến 29/12/2026 13:43 |
 | 27/12/2026 12:38 | v2.41.5 – Cập nhật dữ liệu Inside đến 27/12/2026 12:07 |
 | 25/12/2026 12:33 | v2.41.4 – Rà soát: khôi phục công cụ dựng Master Report, bù ngày online Combo Camera |
 | 25/12/2026 12:18 | v2.41.3 – Cập nhật dữ liệu Inside đến 25/12/2026 11:47 |
