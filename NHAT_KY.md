@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 29/12/2026 15:43 | v2.43 – Đấu nối DVKH (Phòng CUS): trang Dịch vụ khách hàng, xuất Excel/Slide/PDF |
 | 29/12/2026 15:31 | v2.42.1 – TIN: xuất Slide/PDF, slide TIN trong deck trung tâm, số bán theo hệ thống |
 | 29/12/2026 15:21 | v2.42 – Đấu nối TIN-03 (phòng Kỹ thuật): trang Vận hành kỹ thuật, sheet TIN trong báo cáo trung tâm |
 | 29/12/2026 14:11 | v2.41.6 – Cập nhật dữ liệu Inside đến 29/12/2026 13:43 |
