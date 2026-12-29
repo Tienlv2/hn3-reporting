@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 29/12/2026 17:22 | v2.43.2 – UI/UX TIN & DVKH: bảng tự tách khối, tiêu đề cố định khi cuộn, tối ưu mọi màn hình |
 | 29/12/2026 15:47 | v2.43.1 – cấp 2 tài khoản Trưởng phòng (Phòng kỹ thuật, Phòng CUS) |
 | 29/12/2026 15:43 | v2.43 – Đấu nối DVKH (Phòng CUS): trang Dịch vụ khách hàng, xuất Excel/Slide/PDF |
 | 29/12/2026 15:31 | v2.42.1 – TIN: xuất Slide/PDF, slide TIN trong deck trung tâm, số bán theo hệ thống |
