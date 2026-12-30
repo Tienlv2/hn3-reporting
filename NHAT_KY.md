@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 30/12/2026 12:44 | v2.44.2 – xuất Tổng quan đầy đủ: BĐH Ngày online + NSLĐ INT 2026 vs 2025 + TIN + DVKH |
 | 30/12/2026 12:33 | v2.44.1 – mọi kỳ báo cáo tổng quan theo Ngày online; dữ liệu Inside đến 30/12/2026 12:22 |
 | 30/12/2026 11:51 | v2.44 – Tổng quan theo Ngày online khớp tuyệt đối BGĐCN/V3; HR-IBB chuyển trang NSLĐ; NSLĐ năm 2026 vs 2025 |
 | 30/12/2026 11:26 | v2.43.8 – Xuất Tổng quan ghi rõ cách tính HR/IBB, sửa nhận định tiến độ khi hết kỳ |
