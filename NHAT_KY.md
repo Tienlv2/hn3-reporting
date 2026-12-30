@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 30/12/2026 10:50 | v2.43.6 – Tổng quan: cơ cấu CN bán trên địa bàn / bán ra ngoài |
 | 30/12/2026 10:33 | v2.43.5 – cập nhật dữ liệu Inside đến 30/12/2026 09:59 |
 | 29/12/2026 20:20 | v2.43.4 – DVKH: số PTTB chốt theo hệ thống (Ngày online), đối chiếu cùng mốc ngày |
 | 29/12/2026 20:00 | v2.43.3 – DVKH: tách Hà Đông/Thanh Xuân theo danh sách nhân sự, tiến độ ngày |
