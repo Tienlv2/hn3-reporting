@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 30/12/2026 11:51 | v2.44 – Tổng quan theo Ngày online khớp tuyệt đối BGĐCN/V3; HR-IBB chuyển trang NSLĐ; NSLĐ năm 2026 vs 2025 |
 | 30/12/2026 11:26 | v2.43.8 – Xuất Tổng quan ghi rõ cách tính HR/IBB, sửa nhận định tiến độ khi hết kỳ |
 | 30/12/2026 11:17 | v2.43.7 – báo cáo KQKD/BGĐCN theo trung tâm gộp TIN + DVKH |
 | 30/12/2026 10:50 | v2.43.6 – Tổng quan: cơ cấu CN bán trên địa bàn / bán ra ngoài |
