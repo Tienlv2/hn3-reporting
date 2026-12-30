@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 30/12/2026 10:33 | v2.43.5 – cập nhật dữ liệu Inside đến 30/12/2026 09:59 |
 | 29/12/2026 20:20 | v2.43.4 – DVKH: số PTTB chốt theo hệ thống (Ngày online), đối chiếu cùng mốc ngày |
 | 29/12/2026 20:00 | v2.43.3 – DVKH: tách Hà Đông/Thanh Xuân theo danh sách nhân sự, tiến độ ngày |
 | 29/12/2026 17:22 | v2.43.2 – UI/UX TIN & DVKH: bảng tự tách khối, tiêu đề cố định khi cuộn, tối ưu mọi màn hình |
