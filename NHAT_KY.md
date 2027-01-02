@@ -19,6 +19,7 @@
 
 | Thời điểm | Phiên bản – nội dung |
 |---|---|
+| 02/01/2027 15:31 | v2.44.4 – chốt số liệu 2026 đến 31/12/2026 |
 | 30/12/2026 12:52 | v2.44.3 – dự báo NSLĐ T12 KD1 theo xác nhận; 2 nhân sự nghỉ việc không xét |
 | 30/12/2026 12:44 | v2.44.2 – xuất Tổng quan đầy đủ: BĐH Ngày online + NSLĐ INT 2026 vs 2025 + TIN + DVKH |
 | 30/12/2026 12:33 | v2.44.1 – mọi kỳ báo cáo tổng quan theo Ngày online; dữ liệu Inside đến 30/12/2026 12:22 |
